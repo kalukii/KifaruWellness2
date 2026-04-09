@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#FC8C9292"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:orientation="vertical"
+       android:padding="10dp">
+
+<!--       textview goes here-->
+     <TextView
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:text="Health and Wellness"
+         android:textSize="40sp"
+         android:textColor="#607AED"
+         android:fontFamily="casual"
+         android:textAlignment="center"/>
+
+<!--       image view goes here-->
+
+       <!--       buttons go here-->
+       <ImageView
+           android:layout_width="match_parent"
+           android:layout_height="200dp"
+           android:src="@drawable/image1" />
+
+<!--       banner goes here-->
+<com.google.android.gms.ads.AdView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/adview"
+    app:adSize="BANNER"
+    app:adUnitId="ca-app-pub-3940256099942544/6300978111"/>
+
+
+       <Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Health Recipe"
+    android:fontFamily="casual"
+    android:textSize="20sp"
+    android:id="@+id/recipe"
+    android:layout_marginTop="20dp"
+    android:backgroundTint="#ff48b9"/>
+
+<!--       button2-->
+<Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Nutrition advice"
+    android:fontFamily="casual"
+    android:textSize="20sp"
+    android:id="@+id/advice"
+    android:layout_marginTop="10dp"
+    android:backgroundTint="#4872ff" />
+
+<!--       button3-->
+<Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Meditation"
+    android:textSize="20sp"
+    android:fontFamily="casual"
+    android:id="@+id/meditation"
+    android:layout_marginTop="10dp"
+    android:backgroundTint="#EB4EB7"/>
+
+<!--       button3-->
+<Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="hydration Alert"
+    android:textSize="20sp"
+    android:fontFamily="casual"
+    android:id="@+id/hydration"
+    android:layout_marginTop="10dp"
+    android:backgroundTint="#4872ff" />
+
+<!--       button5-->
+<Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Start Exercise"
+    android:fontFamily="casual"
+    android:textSize="20sp"
+    android:id="@+id/exercise"
+    android:layout_marginTop="10dp"
+    android:backgroundTint="#ff48b9"/>
+
+<!--       button6-->
+<Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Daily motivation"
+    android:fontFamily="casual"
+    android:textSize="20sp"
+    android:id="@+id/motivation"
+    android:layout_marginTop="10dp"
+    android:backgroundTint="#4872ff" />
+
+       <Button
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:text="Weekly goals"
+           android:fontFamily="casual"
+           android:textSize="20sp"
+           android:id="@+id/goals"
+           android:layout_marginTop="10dp"
+           android:backgroundTint="#F04FC2" />
+
+<!--       button7-->
+<Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Check Progress"
+    android:textSize="20sp"
+    android:fontFamily="casual"
+    android:id="@+id/progress"
+    android:layout_marginTop="10dp"
+    android:backgroundTint="#4672FA"/>
+
+
+
+
+
+
+
+
+
+
+
+   </LinearLayout>
+
+</ScrollView>

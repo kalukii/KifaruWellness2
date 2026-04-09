@@ -1,0 +1,166 @@
+<resources>
+    <string name="app_name">KifaruWellness</string>
+    <string name="healthy_recipes">
+Healthy Recipes  \n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. \n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. \n\n\n
+
+3. Vegetable Stir Fry  \n
+Carrots, broccoli, and peppers cooked lightly.  \n\n\n
+
+4. Oatmeal Breakfast  \n
+Oats with milk and fruits.  \n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado.  \n\n\n
+
+6. Boiled Eggs  \n
+Rich in protein and easy to prepare. \n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts.  \n\n\n
+
+8. Brown Rice and Beans  \n
+Healthy and full of fiber.  \n\n\n
+
+9. Baked Fish  \n
+Fish baked with lemon and spices.  \n\n\n
+
+10. Greek Yogurt with Honey  \n
+Good for digestion and very nutritious. \n\n\n
+</string>
+
+    <string name="nutrition">
+Nutrition Advice \n\n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. Great for vitamins, minerals, and fiber.\n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. Excellent source of lean protein.\n\n\n
+
+3. Vegetable Stir Fry \n
+Carrots, broccoli, and peppers cooked lightly. Packed with antioxidants and fiber.\n\n\n
+
+4. Oatmeal Breakfast \n
+Oats with milk and fruits. Supports heart health and keeps you full.\n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado. Rich in healthy fats and fiber.\n\n\n
+
+6. Boiled Eggs \n
+Rich in protein and easy to prepare. Helps muscle growth and brain function.\n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts. Provides protein, vitamins, and probiotics.\n\n\n
+
+8. Brown Rice and Beans \n
+Healthy and full of fiber. Great combination of complex carbs and protein.\n\n\n
+
+9. Baked Fish \n
+Fish baked with lemon and  spices. Excellent omega-3 fatty acids source.\n\n\n
+
+10. Greek Yogurt with Honey \n
+Good for digestion and very nutritious. Rich in protein and probiotics.\n\n\n
+
+11. Almonds \n
+A handful of almonds daily. Supports heart health and keeps you energized.\n\n\n
+
+12. Spinach Salad \n
+Spinach, cherry tomatoes, cucumbers, and olive oil. High in iron and vitamins.\n\n\n
+
+13. Quinoa Bowl \n
+Quinoa with vegetables and chickpeas. Complete protein with fiber.\n\n\n
+
+14. Cottage Cheese \n
+Low-fat cottage cheese with fruits. High protein and calcium.\n\n\n
+
+15. Lentil Soup \n
+Warm lentil soup with spices. Excellent source of plant protein and fiber.\n\n\n
+
+16. Berries Mix \n
+Blueberries, raspberries, and strawberries. Rich in antioxidants and vitamins.\n\n\n
+
+17. Sweet Potato \n
+Baked sweet potato. High in fiber and vitamin A.\n\n\n
+
+18. Chia Pudding \n
+Chia seeds soaked in milk or yogurt. Rich in omega-3s and fiber.\n\n\n
+
+19. Turkey Wrap \n
+Whole wheat wrap with turkey and veggies. Lean protein and complex carbs.\n\n\n
+
+20. Green Tea\n
+Unsweetened green tea. Boosts metabolism and rich in antioxidants.\n\n\n
+</string>
+    <string name="meditation">
+        Meditation Activity\n\n
+        1.Relaxation of the mind \n
+        You can relax and meditate by exercising everyday. \n\n
+        2.Mental clarity\n
+        Meditation helps clear the mind and clear mental stress.\n\n
+        3.Stress-reduction\n
+        Meditation helps one forget or calm daily stress on the mind.\n\n
+        4.Emotional-wellbeing\n
+        Meditation enhances emotional stability.\n\n
+        5.Physical health benefits\n
+        It is well known for lowering blood pressure,improve sleep and even strengthen immunity.\n\n
+        6.Attention span improvement\n
+        Meditation trains ones attention span.
+
+    </string>
+    <string name="hydration">
+        Welcome to hydration Activity\n\n
+        1.Sufficient water intake\n
+        Your body needs alot of water as energy supply and for basic human survival.\n\n
+        2.Clean water\n
+        The taken water should be clean and free from germs.\n\n
+        3.Time tracking\n
+        One should track the amount of water drunk and ensure it is upto 8 cups of water at least a day\n\n
+        4.Limit\n
+        One should at least drink a full bottle half a day.
+    </string>
+    <string name="exercise">
+        Exercise Activity\n\n
+        1.Consistency\n
+        Exercise requires one to  be consistent for assuredresults.\n\n
+        2.Progress tracking\n
+        For extra motivation one should check on their progress to know if they need to improve or theyre just on the right path.\n\n
+        3.Diet\n
+        Exercise goes hand in hand with a good diet especially one  with less carbs\n\n
+        4.Targets and goals\n\n
+        If its all about losing wait or gaining muscles one should have a target of when and what to achieve\n\n
+    </string>
+    <string name="motivation">
+        Motivation\n\n
+       1. Daily Inspiration\n
+        Mood Boost for Quick emotional uplift\n\n
+        2.Personal Purpose\n
+        Focus Reminder is to Keeps goals meaningful\n\n
+        3.Streak Rewards\n
+        Daily Streaks to track consistency\n\n
+    </string>
+    <string name="progress">
+        Progress tracking\n\n
+        1.Tracking Dashboard/n
+        Summary View that includes Weekly overview\n\n
+        2.Habit Tracking\n
+        Consistency Score to Track regularity\n\n
+        3.Milestones\n
+        Achievements and Goal completion\n\n
+    </string>
+    <string name="weeklygoals">
+        Weekly ambition\n\n
+        1.Goal Setting\n
+        Simple Targets as Easy weekly goals\n\n
+        2.Custom Plans\n
+        Fitness Goals and Exercise targets\n\
+        Sleep Goals recommended for Better sleep habits\n\n
+        3.Reminders\n
+        Notifications and Timely alerts
+    </string>
+</resources>
